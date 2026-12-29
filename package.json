@@ -1,6 +1,6 @@
 {
   "name": "create-signed-commit",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "GitHub Action to create a signed commit and optionally a signed tag using a GitHub App token.",
   "main": "dist/index.js",
   "scripts": {
@@ -17,22 +17,23 @@
     "@actions/core": "^3.0.1",
     "@actions/exec": "^3.0.0",
     "@actions/glob": "^0.7.0",
-    "minimatch": "^10.2.6"
+    "minimatch": "^11.0.13"
   },
   "devDependencies": {
     "@actions/github": "^9.1.1",
-    "@commitlint/cli": "^21.2.2",
-    "@commitlint/config-conventional": "^21.2.2",
-    "@types/node": "^26.4.0",
-    "@typescript-eslint/eslint-plugin": "^8.65.0",
-    "@typescript-eslint/parser": "^8.66.0",
-    "@vercel/ncc": "^0.45.0",
-    "eslint": "^10.8.1",
-    "prettier": "^3.9.6",
-    "semantic-release": "^25.0.9",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.2.4",
+    "@types/node": "^26.6.12",
+    "@typescript-eslint/eslint-plugin": "^8.77.0",
+    "@typescript-eslint/parser": "^8.74.0",
+    "@vercel/ncc": "^0.45.1",
+    "eslint": "^10.16.0",
+    "prettier": "^3.10.3",
+    "semantic-release": "^26.0.3",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
+    "typescript-eslint": "^8.77.0",
     "typescript-latest": "npm:typescript@^7.0.2",
-    "typescript-eslint": "^8.67.0",
-    "vitest": "^4.1.10"
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
   }
 }
